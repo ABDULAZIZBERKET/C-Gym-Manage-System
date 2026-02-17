@@ -1,0 +1,12 @@
+C:\Users\abdulaziz\Desktop\c++\Course # 14\Gym Manage Project\bin\Debug\Gym Manage Project.exe.config
+C:\Users\abdulaziz\Desktop\c++\Course # 14\Gym Manage Project\bin\Debug\Gym Manage Project.exe
+C:\Users\abdulaziz\Desktop\c++\Course # 14\Gym Manage Project\bin\Debug\Gym Manage Project.pdb
+C:\Users\abdulaziz\Desktop\c++\Course # 14\Gym Manage Project\obj\Debug\Gym Manage Project.csproj.AssemblyReference.cache
+C:\Users\abdulaziz\Desktop\c++\Course # 14\Gym Manage Project\obj\Debug\Gym_Manage_Project.Form1.resources
+C:\Users\abdulaziz\Desktop\c++\Course # 14\Gym Manage Project\obj\Debug\Gym_Manage_Project.Properties.Resources.resources
+C:\Users\abdulaziz\Desktop\c++\Course # 14\Gym Manage Project\obj\Debug\Gym Manage Project.csproj.GenerateResource.cache
+C:\Users\abdulaziz\Desktop\c++\Course # 14\Gym Manage Project\obj\Debug\Gym Manage Project.csproj.CoreCompileInputs.cache
+C:\Users\abdulaziz\Desktop\c++\Course # 14\Gym Manage Project\obj\Debug\Gym Manage Project.exe
+C:\Users\abdulaziz\Desktop\c++\Course # 14\Gym Manage Project\obj\Debug\Gym Manage Project.pdb
+C:\Users\abdulaziz\Desktop\c++\Course # 14\Gym Manage Project\obj\Debug\Gym Manage Project.exe.config
+C:\Users\abdulaziz\Desktop\c++\Course # 14\Gym Manage Project\obj\Debug\Gym_Manage_Project.frmMemberDetails.resources
